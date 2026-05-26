@@ -1,0 +1,40 @@
+<!--memoとwritingtestをつなぐ-->
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <title>休憩</title>
+    <link rel="stylesheet" href="WritingTest.css">
+</head>
+
+<body>
+    <div id = "break">
+    <p>お疲れ様でした。<br>5分間休憩をとり、指示があったら下のボタンをクリックして下さい。</p>
+
+    <button type="button" id="teststart">テストを始める</button>
+    </div>
+</body>
+
+<script>
+    document.getElementById("teststart").onclick = function () {
+        //次ページに移動
+        window.location.href = "writingtest.html";
+    }
+</script>
+
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    #break {
+        text-align: center;
+    }
+    button {
+        font-size: 20px;
+        padding: 10px 20px;
+    }
+</style>

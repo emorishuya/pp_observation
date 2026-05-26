@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <link rel="stylesheet" href="WritingTest.css">
+  <title>テスト</title>
+  
+</head>
+<body class="canvas-right-layout">
+  <div class="left">
+      <!-- 解答者ID -->
+      ID：<input type="number" id="AnswerID" min="0"></p>
+
+      <label><input type="radio" name="hituatu"  checked>タイプA</label>
+      <label><input type="radio" name="hituatu" >タイプB</label><br><br>
+      <div>
+</div>
+<div>
+  <label for="eraserSize">消しゴムサイズ:</label>
+  <input type="range" id="eraserSize" min="5" max="50" value="15">
+  <span id="eraserSizeValue">15</span>
+</div>
+
+
+      <!-- 計測開始/終了ボタン -->
+      <button type="button" class="" id="Max">Max計測開始</button>
+      <button type="button" class="" id="Min">Min計測開始</button>
+
+    
+      <!-- ペン→消しゴム変更 -->
+      <br>
+      <button type="button" class="" id="pen">pen</button>
+      <button type="button" class="" id="eraser">eraser</button>
+      </br>
+
+      <button type="button" class="" id="next" disabled>次へ</button>
+      
+  </div>
+
+  <div class = "right">
+      <div id="Canvas">
+        <div class="canvas-layer" >
+          <div id="canvasWrapper">
+          <canvas id="mainCanvas" class="canva" style="touch-action: none; "></canvas>
+          </div>
+        </div>
+  </div>
+<script src="test.js"></script>
+</body>
+
+</html>
+

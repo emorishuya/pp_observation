@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+<link rel="stylesheet" href="WritingTest.css">
+<script src="memo.js"></script>
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.js"></script>
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>ノート_タイプA </title>
+</head>
+ 
+<body>
+  <div class = "left">
+
+      <p id="questionSentence"><br>計測開始を押してから描画を始め、図形は必ず書くようにして下さい。<br>終わったら、各問題毎に計測終了ボタンを押してください。</p>
+
+      <!-- 問題選択 -->
+      <label><input type="radio"  onclick="return confirm('問題を変更します。計測終了ボタンは押しましたか？')"name="question" value="kaisetu1"  checked>問題1</label>
+      <label><input type="radio"  onclick="return confirm('問題を変更します。計測終了ボタンは押しましたか？')"name="question" value="kaisetu2" >問題2</label><br><br>
+
+      <button type="button" class="" id="start">計測開始</button>
+      <button type="button" class="" id="finish">計測終了</button>　　
+      <button type="button" class="" id="back">前ページ</button>
+      <button type="button" class="" id="next">次ページ</button>　　
+      <button type="button" class="" id="movie">動画未視聴</button>
+      <button type="button" class="" id="allfinish">終了</button>
+      <p id="Time"></p>
+      
+      <!-- ペン→消しゴム変更 -->
+      <div id="pen-eraser" width="300px" style=" border: 1px solid #232323;"><p id="text">ペン→消しゴム</p></div>
+
+
+      <p id ="Tiptext"><b>問題1：</b>図のような折れ線を、直径2cmの円がAからBまで滑らず移動するとき、<br>円が通った部分の<B><U>面積</U></B>を求めて下さい。</p>
+      <div id = "Qimg"><img src="image/kaisetu1.png"></div><br>
+
+  </div>
+  
+  <div class = "right">
+      <div id="Canvas">
+        <div class="canvas-layer" >
+          <canvas id="concat"></canvas>
+          <canvas id="mainCanvas"   class="canva"style="touch-action: none; "></canvas>
+        </div>
+      </div> 
+  </div>
+
+</body>
+
+</html>
+<script
+  src="https://code.jquery.com/jquery-2.2.4.min.js"
+  integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+  crossorigin="anonymous"></script>
+

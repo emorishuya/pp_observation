@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <link rel="stylesheet" href="WritingTest.css" />
+    <script src="writingtest_2.js"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.js"></script>
+    <meta http-equiv="Cache-Control" content="no-cache" />
+    <title>テスト_タイプA</title>
+  </head>
+
+  <body>
+    <div id="UI">
+      <button type="button" class="" id="start">計測開始</button>
+      <button type="button" class="" id="finish">計測終了</button>
+      <!-- <button type="button" class="" id="back">前ページ</button>
+      <button type="button" class="" id="next">次ページ</button> -->
+      <p id="Time"></p>
+
+      <label for="eraserSize">消しゴムサイズ:</label>
+      <input type="range" id="eraserSize" min="5" max="50" value="15" />
+      <span id="eraserSizeValue">15</span>
+
+      <!-- ペン→消しゴム変更 -->
+      <p>
+        <button type="button" class="" id="pen">pen</button>
+        <button type="button" class="" id="eraser">eraser</button>
+         </p>
+      <span id="hoge"></span>
+
+      <button id="undo-button">Undo</button>
+      <button id="redo-button">Redo</button>
+    </div>
+    <div id="Canvas">
+      <div class="canvas-layer">
+        <canvas
+          id="mainCanvas"
+          class="canva"
+          style="touch-action: none; position: absolute; top: 0; left: 0"
+        ></canvas>
+      </div>
+    </div>
+  </body>
+</html>
+<script
+  src="https://code.jquery.com/jquery-2.2.4.min.js"
+  integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
+  crossorigin="anonymous"
+></script>
